@@ -1,0 +1,7 @@
+{
+  "editor.inlineSuggest.enabled": true,
+  "codeium.enableConfig": {
+    "*": true,
+    "javascript": true
+  }
+}
